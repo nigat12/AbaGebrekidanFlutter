@@ -1,0 +1,808 @@
+{
+  "meta": {
+    "version": "2.0.0",
+    "generatedAt": "2026-11-11T06:00:00Z",
+    "locale": "am+en",
+    "source": "local-asset",
+    "note": "Sample payload shaped like the production API response. Replace with your real endpoint and set ApiConfig.baseUrl.",
+    "speaker": {
+      "id": "spk_aba_gebrekidan",
+      "name": {
+        "am": "አባ ገብረኪዳን",
+        "en": "Aba Gebrekidan"
+      },
+      "title": {
+        "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን አስተማሪ",
+        "en": "Teacher of the Ethiopian Orthodox Tewahedo Church"
+      }
+    },
+    "languages": [
+      {
+        "code": "am",
+        "label": "አማርኛ",
+        "native": "አማርኛ"
+      },
+      {
+        "code": "en",
+        "label": "English",
+        "native": "English"
+      }
+    ]
+  },
+  "ads": {
+    "enabled": true,
+    "onlyInEnglish": false,
+    "allowedLanguages": ["am", "en"],
+    "bannerEnabled": true,
+    "interstitialEnabled": true,
+    "interstitialClickThreshold": 3,
+    "rewardedDownloadsEnabled": true,
+    "nativeAdsEnabled": true,
+    "nativeAdInterval": 4,
+    "appOpenAdEnabled": true,
+    "appOpenCooldownMinutes": 30,
+    "levelPlay": {
+      "androidAppKey": "1d95b7dd5",
+      "iosAppKey": "1d95b7dd5",
+      "mediatedNetworks": ["admob", "meta", "unity_ads"],
+      "bannerAdUnitId": "lp_banner_main",
+      "interstitialAdUnitId": "lp_interstitial_sermon_click",
+      "rewardedAdUnitId": "lp_rewarded_download",
+      "nativeAdUnitId": "lp_native_list"
+    },
+    "admob": {
+      "androidAppOpenUnitId": "ca-app-pub-3940256099942544/9257395921",
+      "iosAppOpenUnitId": "ca-app-pub-3940256099942544/5575463023"
+    },
+    "fallbackSponsoredItems": [
+      {
+        "id": "sp_01",
+        "network": "LevelPlay · AdMob / Meta / Unity",
+        "headline": {
+          "am": "ኦርቶዶክሳዊ መጻሕፍትና መዝሙራት በስልክዎ",
+          "en": "Orthodox Spiritual Books & Hymns Library"
+        },
+        "body": {
+          "am": "የአባቶች ትርጓሜ፣ የጸሎት መጻሕፍትና መንፈሳዊ ትምህርቶችን በነፃ ያግኙ።",
+          "en": "Explore patristic commentaries, daily prayer books, and liturgical guides anywhere."
+        },
+        "cta": {
+          "am": "ይመልከቱ",
+          "en": "Learn More"
+        },
+        "targetSermonId": "sib_006"
+      },
+      {
+        "id": "sp_02",
+        "network": "LevelPlay · Unity / Meta",
+        "headline": {
+          "am": "የቅዱሳን ታሪክና ስንክሳር መተግበሪያ",
+          "en": "Daily Synaxarium & Lives of the Saints"
+        },
+        "body": {
+          "am": "የዕለቱን ቅዱሳን ታሪክና በዓላት በየቀኑ በማስታወሻ ይከታተሉ።",
+          "en": "Read daily readings of the Ethiopian Orthodox Synaxarium with feast reminders."
+        },
+        "cta": {
+          "am": "ክፈት",
+          "en": "Explore"
+        },
+        "targetSermonId": "sib_009"
+      }
+    ]
+  },
+  "notifications": {
+    "oneSignalAppId": "00000000-0000-0000-0000-000000000000",
+    "firebaseEnabled": true,
+    "oneSignalEnabled": true,
+    "defaultSubscribed": true,
+    "topics": [
+      {
+        "id": "new_sermons",
+        "name": {
+          "am": "አዲስ ስብከቶች",
+          "en": "New Sermons"
+        },
+        "description": {
+          "am": "አዲስ ትምህርት ሲለቀቅ ወዲያውኑ ማሳወቂያ ይድረስዎት።",
+          "en": "Get notified immediately when a new sermon is published."
+        },
+        "defaultEnabled": true
+      },
+      {
+        "id": "feasts_fasts",
+        "name": {
+          "am": "በዓላትና አጽዋማት",
+          "en": "Feasts & Fasting Reminders"
+        },
+        "description": {
+          "am": "ለዐቢይ በዓላትና የጾም ወቅቶች የተመረጡ ስብከቶች።",
+          "en": "Curated teachings for upcoming feasts and liturgical fasts."
+        },
+        "defaultEnabled": true
+      },
+      {
+        "id": "daily_wisdom",
+        "name": {
+          "am": "የዕለቱ መንፈሳዊ ምክር",
+          "en": "Daily Spiritual Counsel"
+        },
+        "description": {
+          "am": "በየዕለቱ አጭር መንፈሳዊ ማስታወሻና የጸሎት ጥሪ።",
+          "en": "Short daily reflections and reminders from Aba Gebrekidan."
+        },
+        "defaultEnabled": false
+      }
+    ]
+  },
+  "homeSections": [
+    {
+      "id": "sec_essential_repentance",
+      "title": {
+        "am": "ለንስሐና ለጸሎት የተመረጡ",
+        "en": "Essential Teachings on Prayer & Repentance"
+      },
+      "subtitle": {
+        "am": "መንፈሳዊ ሕይወትን የሚያድሱ መሠረታዊ ትምህርቶች",
+        "en": "Foundational sermons to renew your spiritual walk"
+      },
+      "style": "rail",
+      "accent": "#E0A93F",
+      "itemIds": ["sib_001", "sib_012", "sib_002", "sib_008", "sib_018", "sib_003"]
+    },
+    {
+      "id": "sec_marian_saints",
+      "title": {
+        "am": "ነገረ ማርያምና ቅዱሳን",
+        "en": "Our Lady Mary & The Saints"
+      },
+      "subtitle": {
+        "am": "ስለ ቅድስት ድንግል ማርያምና ቅዱሳን አማላጅነት",
+        "en": "Honouring the Ark of the Covenant and angelic intercession"
+      },
+      "style": "featured",
+      "accent": "#7C9BD6",
+      "itemIds": ["sib_006", "sib_009", "sib_017"]
+    },
+    {
+      "id": "sec_christian_family",
+      "title": {
+        "am": "ክርስቲያናዊ ሕይወትና ቤተሰብ",
+        "en": "Christian Living & Endurance"
+      },
+      "subtitle": {
+        "am": "በፈተና ውስጥ መጽናት፣ ምሕረትና በቃሉ መኖር",
+        "en": "Patience in trials, joyful giving, and living by the Word"
+      },
+      "style": "rail",
+      "accent": "#5FA98C",
+      "itemIds": ["sib_005", "sib_004", "sib_010", "sib_013", "sib_015"]
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_prayer",
+      "name": { "am": "ጸሎት", "en": "Prayer" },
+      "icon": "prayer"
+    },
+    {
+      "id": "cat_fasting",
+      "name": { "am": "ጾም", "en": "Fasting" },
+      "icon": "fasting"
+    },
+    {
+      "id": "cat_faith",
+      "name": { "am": "እምነት", "en": "Faith" },
+      "icon": "faith"
+    },
+    {
+      "id": "cat_repentance",
+      "name": { "am": "ንስሐ", "en": "Repentance" },
+      "icon": "repentance"
+    },
+    {
+      "id": "cat_saints",
+      "name": { "am": "ቅዱሳን", "en": "Saints" },
+      "icon": "saints"
+    },
+    {
+      "id": "cat_mary",
+      "name": { "am": "ቅድስት ማርያም", "en": "St. Mary" },
+      "icon": "mary"
+    },
+    {
+      "id": "cat_feasts",
+      "name": { "am": "በዓላት", "en": "Feasts" },
+      "icon": "feasts"
+    },
+    {
+      "id": "cat_scripture",
+      "name": { "am": "መጽሐፍ ቅዱስ", "en": "Scripture" },
+      "icon": "scripture"
+    },
+    {
+      "id": "cat_communion",
+      "name": { "am": "ቁርባን", "en": "Communion" },
+      "icon": "communion"
+    },
+    {
+      "id": "cat_family",
+      "name": { "am": "ቤተሰብ", "en": "Family" },
+      "icon": "family"
+    }
+  ],
+  "series": [
+    {
+      "id": "ser_foundations",
+      "name": { "am": "የእምነት መሠረቶች", "en": "Foundations of Faith" },
+      "description": {
+        "am": "ከመሠረታዊ ትምህርቶች ጀምሮ እምነትን ለመገንባት የተዘጋጁ ስብከቶች።",
+        "en": "Sermons that build a firm foundation, starting from the essentials."
+      },
+      "accent": "#E0A93F"
+    },
+    {
+      "id": "ser_feasts",
+      "name": { "am": "በዓላትና ወቅቶች", "en": "Feasts & Seasons" },
+      "description": {
+        "am": "የቤተ ክርስቲያንን በዓላትና የጾም ወቅቶች የሚያብራሩ ስብከቶች።",
+        "en": "Walking through the Church's feasts, fasts and liturgical seasons."
+      },
+      "accent": "#C9734B"
+    },
+    {
+      "id": "ser_saints",
+      "name": { "am": "ቅዱሳንና አማላጆች", "en": "Saints & Intercessors" },
+      "description": {
+        "am": "የቅዱሳንን ሕይወትና አማላጅነት የሚያስተምሩ ስብከቶች።",
+        "en": "The lives and intercession of the saints who pray for us."
+      },
+      "accent": "#7C9BD6"
+    },
+    {
+      "id": "ser_living",
+      "name": { "am": "የክርስቲያናዊ ሕይወት", "en": "Christian Living" },
+      "description": {
+        "am": "በዕለት ተዕለት ሕይወት እምነትን በተግባር ማሳየት።",
+        "en": "Living the faith with integrity in ordinary, daily life."
+      },
+      "accent": "#5FA98C"
+    }
+  ],
+  "sermons": [
+    {
+      "id": "sib_001",
+      "seriesId": "ser_foundations",
+      "categoryIds": ["cat_prayer", "cat_faith"],
+      "title": { "am": "የጸሎት ኃይል", "en": "The Power of Prayer" },
+      "description": {
+        "am": "ጸሎት ከእግዚአብሔር ጋር የሚያገናኘን ሕያው ውይይት ነው። በዚህ ስብከት ጸሎትን እንዴት እንደምንጀምር፣ እንደምንጸናና በፀጥታ ጊዜ እንደምንጸልይ እንማራለን።",
+        "en": "Prayer is a living conversation with God. In this sermon we learn how to begin, how to persevere, and how to pray when words run out."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_001_am.jpg",
+        "en": "assets/images/covers/cover_sib_001_en.jpg"
+      },
+      "tags": { "am": ["ጸሎት", "እምነት"], "en": ["prayer", "faith"] },
+      "publishedAt": "2026-11-07T06:00:00Z",
+      "durationSeconds": 90,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_1.mp3",
+        "durationSeconds": 513,
+        "sizeBytes": 1540615,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": {
+        "url": "asset:assets/media/video/sib_video_1.mp4",
+        "durationSeconds": 90,
+        "sizeBytes": 4856909,
+        "height": 540,
+        "mimeType": "video/mp4"
+      },
+      "stats": { "playCount": 4820, "downloadCount": 867, "ratingAvg": 4.4, "ratingCount": 40 },
+      "flags": { "featured": true, "new": true }
+    },
+    {
+      "id": "sib_002",
+      "seriesId": "ser_feasts",
+      "categoryIds": ["cat_fasting", "cat_repentance"],
+      "title": { "am": "ጾም፡ የነፍስ ክንፍ", "en": "Fasting: The Wing of the Soul" },
+      "description": {
+        "am": "ጾም ሥጋን መግደል ሳይሆን ነፍስን ማሳደግ ነው። የጾምን መንፈሳዊ ትርጉምና በትክክል እንዴት እንደምንጾም እንይ።",
+        "en": "Fasting is not punishing the body but raising the soul. We look at its spiritual meaning and how to fast with joy rather than display."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_002_am.jpg",
+        "en": "assets/images/covers/cover_sib_002_en.jpg"
+      },
+      "tags": { "am": ["ጾም", "ትሕትና"], "en": ["fasting", "humility"] },
+      "publishedAt": "2026-11-02T06:00:00Z",
+      "durationSeconds": 605,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_2.mp3",
+        "durationSeconds": 605,
+        "sizeBytes": 1816624,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 6110, "downloadCount": 1099, "ratingAvg": 4.5, "ratingCount": 77 },
+      "flags": { "featured": true, "new": true }
+    },
+    {
+      "id": "sib_003",
+      "seriesId": "ser_living",
+      "categoryIds": ["cat_repentance", "cat_family"],
+      "title": { "am": "ምሕረት፡ ፈውስ የሆነች", "en": "Mercy That Heals" },
+      "description": {
+        "am": "ምሕረት ከራሳችን በላይ የሚያየውን የእግዚአብሔርን ልብ ያሳያል። ለሌሎች ምሕረት ማድረግ ለራሳችን ፈውስ ነው።",
+        "en": "Mercy reveals God's heart that sees beyond our own interest. To forgive others is to find healing for ourselves."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_003_am.jpg",
+        "en": "assets/images/covers/cover_sib_003_en.jpg"
+      },
+      "tags": { "am": ["ምሕረት", "ይቅርታ"], "en": ["mercy", "forgiveness"] },
+      "publishedAt": "2026-10-29T06:00:00Z",
+      "durationSeconds": 469,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_3.mp3",
+        "durationSeconds": 469,
+        "sizeBytes": 1408644,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 3980, "downloadCount": 716, "ratingAvg": 4.6, "ratingCount": 114 },
+      "flags": { "featured": false, "new": true }
+    },
+    {
+      "id": "sib_004",
+      "seriesId": "ser_foundations",
+      "categoryIds": ["cat_faith", "cat_prayer"],
+      "title": { "am": "እምነት እንደ ሰናፍጭ ቅንጣት", "en": "Faith Like a Mustard Seed" },
+      "description": {
+        "am": "ትንሽ እምነት ትልቅ ለውጥ ያመጣል። እምነትን በዕለት ተዕለት ተግባር እንዴት እንለማመድ?",
+        "en": "A small faith moves mountains. How do we practise faith in the ordinary decisions of an ordinary week?"
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_004_am.jpg",
+        "en": "assets/images/covers/cover_sib_004_en.jpg"
+      },
+      "tags": { "am": ["እምነት"], "en": ["faith"] },
+      "publishedAt": "2026-10-24T06:00:00Z",
+      "durationSeconds": 726,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_4.mp3",
+        "durationSeconds": 726,
+        "sizeBytes": 2179622,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 5310, "downloadCount": 955, "ratingAvg": 4.7, "ratingCount": 151 },
+      "flags": { "featured": false, "new": true }
+    },
+    {
+      "id": "sib_005",
+      "seriesId": "ser_living",
+      "categoryIds": ["cat_faith", "cat_repentance"],
+      "title": { "am": "ትዕግስት በማዕበል ውስጥ", "en": "Patience in the Storm" },
+      "description": {
+        "am": "ማዕበል ሲመጣ እምነታችን ይፈተናል። ትዕግስት በመከራ ውስጥ ሰላምን የሚጠብቅ ስጦታ ነው።",
+        "en": "Storms test our faith. Patience is the gift that keeps peace inside the trial instead of only waiting for it to end."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_005_am.jpg",
+        "en": "assets/images/covers/cover_sib_005_en.jpg"
+      },
+      "tags": { "am": ["ትዕግስት", "መከራ"], "en": ["patience", "trials"] },
+      "publishedAt": "2026-10-20T06:00:00Z",
+      "durationSeconds": 75,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_5.mp3",
+        "durationSeconds": 397,
+        "sizeBytes": 1192585,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": {
+        "url": "asset:assets/media/video/sib_video_2.mp4",
+        "durationSeconds": 75,
+        "sizeBytes": 3815154,
+        "height": 540,
+        "mimeType": "video/mp4"
+      },
+      "stats": { "playCount": 7440, "downloadCount": 1339, "ratingAvg": 4.8, "ratingCount": 188 },
+      "flags": { "featured": true, "new": true }
+    },
+    {
+      "id": "sib_006",
+      "seriesId": "ser_saints",
+      "categoryIds": ["cat_mary", "cat_faith"],
+      "title": { "am": "የጽላት ታቦት፡ ቅድስት ማርያም", "en": "The Ark of the Covenant: Our Lady Mary" },
+      "description": {
+        "am": "ቅድስት ማርያም የቃሉ ማደሪያ ሆነች። በእርሷ ትሕትናና በእምነቷ ምሳሌ እናገኛለን።",
+        "en": "Our Lady Mary became the dwelling of the Word. In her humility and her obedience we find the pattern of a life that receives God."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_006_am.jpg",
+        "en": "assets/images/covers/cover_sib_006_en.jpg"
+      },
+      "tags": { "am": ["ማርያም", "ትሕትና"], "en": ["mary", "humility"] },
+      "publishedAt": "2026-10-15T06:00:00Z",
+      "durationSeconds": 541,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_6.mp3",
+        "durationSeconds": 541,
+        "sizeBytes": 1624624,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 9120, "downloadCount": 1641, "ratingAvg": 4.9, "ratingCount": 225 },
+      "flags": { "featured": true, "new": true }
+    },
+    {
+      "id": "sib_007",
+      "seriesId": "ser_feasts",
+      "categoryIds": ["cat_feasts", "cat_faith"],
+      "title": { "am": "ተስፋ ትንሣኤ", "en": "The Hope of Resurrection" },
+      "description": {
+        "am": "ትንሣኤ የክርስትና ሕይወት ማዕዘን ነው። በትንሣኤ ተስፋ መከራንና ሞትን እንዴት እንደምንጋፈጥ?",
+        "en": "The resurrection is the corner of Christian hope. With that hope we face suffering, grief and death differently."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_007_am.jpg",
+        "en": "assets/images/covers/cover_sib_007_en.jpg"
+      },
+      "tags": { "am": ["ትንሣኤ", "ተስፋ"], "en": ["resurrection", "hope"] },
+      "publishedAt": "2026-10-10T06:00:00Z",
+      "durationSeconds": 513,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_1.mp3",
+        "durationSeconds": 513,
+        "sizeBytes": 1540615,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 8630, "downloadCount": 1553, "ratingAvg": 4.4, "ratingCount": 262 },
+      "flags": { "featured": false, "new": false }
+    },
+    {
+      "id": "sib_008",
+      "seriesId": "ser_living",
+      "categoryIds": ["cat_repentance", "cat_faith"],
+      "title": { "am": "ትሕትና፡ የጸጋ ደጅ", "en": "Humility: The Gate of Grace" },
+      "description": {
+        "am": "ትሕትና ራስን መናቅ ሳይሆን እውነትን ማወቅ ነው። ጸጋ ትሑታንን ትፈልጋለች።",
+        "en": "Humility is not thinking less of yourself but seeing yourself truthfully. Grace finds a home in the humble heart."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_008_am.jpg",
+        "en": "assets/images/covers/cover_sib_008_en.jpg"
+      },
+      "tags": { "am": ["ትሕትና"], "en": ["humility"] },
+      "publishedAt": "2026-10-05T06:00:00Z",
+      "durationSeconds": 605,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_2.mp3",
+        "durationSeconds": 605,
+        "sizeBytes": 1816624,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 4470, "downloadCount": 804, "ratingAvg": 4.5, "ratingCount": 299 },
+      "flags": { "featured": false, "new": false }
+    },
+    {
+      "id": "sib_009",
+      "seriesId": "ser_saints",
+      "categoryIds": ["cat_saints", "cat_prayer"],
+      "title": { "am": "ቅዱስ ሚካኤል፡ ጠባቂያችን", "en": "St. Michael, the Guardian" },
+      "description": {
+        "am": "መላእክት በሕይወታችን ውስጥ ያላቸው ሚናና የቅዱስ ሚካኤል አማላጅነት።",
+        "en": "The role of the angels in our life, and the intercession of St. Michael who stands guard over the faithful."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_009_am.jpg",
+        "en": "assets/images/covers/cover_sib_009_en.jpg"
+      },
+      "tags": { "am": ["ቅዱሳን", "መላእክት"], "en": ["saints", "angels"] },
+      "publishedAt": "2026-09-30T06:00:00Z",
+      "durationSeconds": 75,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_3.mp3",
+        "durationSeconds": 469,
+        "sizeBytes": 1408644,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": {
+        "url": "asset:assets/media/video/sib_video_2.mp4",
+        "durationSeconds": 75,
+        "sizeBytes": 3815154,
+        "height": 540,
+        "mimeType": "video/mp4"
+      },
+      "stats": { "playCount": 10480, "downloadCount": 1886, "ratingAvg": 4.6, "ratingCount": 76 },
+      "flags": { "featured": true, "new": false }
+    },
+    {
+      "id": "sib_010",
+      "seriesId": "ser_living",
+      "categoryIds": ["cat_family", "cat_faith"],
+      "title": { "am": "መስጠት በደስታ ልብ", "en": "Giving with a Joyful Heart" },
+      "description": {
+        "am": "ስጦታ መጠኑ ሳይሆን ልቡ ይቆጠራል። በደስታ የሚሰጥ ልብ የእግዚአብሔርን ልብ ይመስላል።",
+        "en": "It is the heart, not the amount, that is counted. A cheerful giver mirrors the generosity of God."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_010_am.jpg",
+        "en": "assets/images/covers/cover_sib_010_en.jpg"
+      },
+      "tags": { "am": ["ስጦታ"], "en": ["giving"] },
+      "publishedAt": "2026-09-24T06:00:00Z",
+      "durationSeconds": 726,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_4.mp3",
+        "durationSeconds": 726,
+        "sizeBytes": 2179622,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 3260, "downloadCount": 586, "ratingAvg": 4.7, "ratingCount": 113 },
+      "flags": { "featured": false, "new": false }
+    },
+    {
+      "id": "sib_011",
+      "seriesId": "ser_feasts",
+      "categoryIds": ["cat_communion", "cat_fasting"],
+      "title": { "am": "ምስጢረ ቅዱስ ቁርባን", "en": "The Mystery of Holy Communion" },
+      "description": {
+        "am": "ቅዱስ ቁርባን ከክርስቶስ ጋር የሚያገናኘን ምስጢር ነው። በብቃት እንዴት እንቅረብ?",
+        "en": "Holy Communion is the mystery that unites us to Christ. How do we approach the chalice worthily and with reverence?"
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_011_am.jpg",
+        "en": "assets/images/covers/cover_sib_011_en.jpg"
+      },
+      "tags": { "am": ["ቁርባን"], "en": ["communion"] },
+      "publishedAt": "2026-09-19T06:00:00Z",
+      "durationSeconds": 397,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_5.mp3",
+        "durationSeconds": 397,
+        "sizeBytes": 1192585,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 7690, "downloadCount": 1384, "ratingAvg": 4.8, "ratingCount": 150 },
+      "flags": { "featured": false, "new": false }
+    },
+    {
+      "id": "sib_012",
+      "seriesId": "ser_foundations",
+      "categoryIds": ["cat_repentance", "cat_prayer"],
+      "title": { "am": "ንስሐ፡ ወደ ቤት መመለስ", "en": "Repentance: Returning Home" },
+      "description": {
+        "am": "ንስሐ ከኃጢአት መራቅ ብቻ ሳይሆን ወደ አባት ቤት መመለስ ነው።",
+        "en": "Repentance is more than turning from sin; it is coming home to the Father who has been waiting."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_012_am.jpg",
+        "en": "assets/images/covers/cover_sib_012_en.jpg"
+      },
+      "tags": { "am": ["ንስሐ", "ምሕረት"], "en": ["repentance", "mercy"] },
+      "publishedAt": "2026-09-13T06:00:00Z",
+      "durationSeconds": 541,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_6.mp3",
+        "durationSeconds": 541,
+        "sizeBytes": 1624624,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 9950, "downloadCount": 1791, "ratingAvg": 4.9, "ratingCount": 187 },
+      "flags": { "featured": true, "new": false }
+    },
+    {
+      "id": "sib_013",
+      "seriesId": "ser_foundations",
+      "categoryIds": ["cat_scripture", "cat_faith"],
+      "title": { "am": "በቃሉ መኖር", "en": "Living by the Word" },
+      "description": {
+        "am": "መጽሐፍ ቅዱስ የተነበበ መጽሐፍ ብቻ ሳይሆን የሚኖር ቃል ነው። ቃሉን በሕይወት እንዴት እናድርግ?",
+        "en": "Scripture is not only a book to be read but a word to be lived. How do we let the word take root in daily decisions?"
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_013_am.jpg",
+        "en": "assets/images/covers/cover_sib_013_en.jpg"
+      },
+      "tags": { "am": ["መጽሐፍ ቅዱስ"], "en": ["scripture"] },
+      "publishedAt": "2026-09-08T06:00:00Z",
+      "durationSeconds": 60,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_1.mp3",
+        "durationSeconds": 513,
+        "sizeBytes": 1540615,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": {
+        "url": "asset:assets/media/video/sib_video_3.mp4",
+        "durationSeconds": 60,
+        "sizeBytes": 3453645,
+        "height": 540,
+        "mimeType": "video/mp4"
+      },
+      "stats": { "playCount": 5840, "downloadCount": 1051, "ratingAvg": 4.4, "ratingCount": 224 },
+      "flags": { "featured": false, "new": false }
+    },
+    {
+      "id": "sib_014",
+      "seriesId": "ser_feasts",
+      "categoryIds": ["cat_scripture", "cat_feasts"],
+      "title": { "am": "ትንቢትና ፍጻሜው", "en": "Prophecy and Fulfilment" },
+      "description": {
+        "am": "ነቢያት የተናገሩት ቃል በክርስቶስ ተፈጸመ። ትንቢት የእግዚአብሔርን ታማኝነት ያሳያል።",
+        "en": "What the prophets spoke was fulfilled in Christ. Prophecy shows the faithfulness of God across generations."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_014_am.jpg",
+        "en": "assets/images/covers/cover_sib_014_en.jpg"
+      },
+      "tags": { "am": ["ትንቢት"], "en": ["prophecy"] },
+      "publishedAt": "2026-09-02T06:00:00Z",
+      "durationSeconds": 605,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_2.mp3",
+        "durationSeconds": 605,
+        "sizeBytes": 1816624,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 4110, "downloadCount": 739, "ratingAvg": 4.5, "ratingCount": 261 },
+      "flags": { "featured": false, "new": false }
+    },
+    {
+      "id": "sib_015",
+      "seriesId": "ser_foundations",
+      "categoryIds": ["cat_faith", "cat_communion"],
+      "title": { "am": "ቤተ ክርስቲያን፡ እናታችን", "en": "The Church as Mother" },
+      "description": {
+        "am": "ቤተ ክርስቲያን የምንወለድባት፣ የምንመገብባትና የምንጠበቅባት እናት ነች።",
+        "en": "The Church is the mother who gives us birth in baptism, feeds us with the mysteries and keeps us in her care."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_015_am.jpg",
+        "en": "assets/images/covers/cover_sib_015_en.jpg"
+      },
+      "tags": { "am": ["ቤተ ክርስቲያን"], "en": ["church"] },
+      "publishedAt": "2026-08-28T06:00:00Z",
+      "durationSeconds": 469,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_3.mp3",
+        "durationSeconds": 469,
+        "sizeBytes": 1408644,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 3520, "downloadCount": 633, "ratingAvg": 4.6, "ratingCount": 298 },
+      "flags": { "featured": false, "new": false }
+    },
+    {
+      "id": "sib_016",
+      "seriesId": "ser_feasts",
+      "categoryIds": ["cat_feasts", "cat_faith"],
+      "title": { "am": "የሐዋርያት እሳት", "en": "The Apostles' Fire" },
+      "description": {
+        "am": "በጴንጤቆስጤ መንፈስ ቅዱስ ወረደ፤ ፈሪዎቹ ሐዋርያት ደፋሮች ሆኑ። ያ እሳት ዛሬም ይጠራናል።",
+        "en": "At Pentecost the Holy Spirit came down and fearful apostles became bold witnesses. That fire still calls us today."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_016_am.jpg",
+        "en": "assets/images/covers/cover_sib_016_en.jpg"
+      },
+      "tags": { "am": ["መንፈስ ቅዱስ"], "en": ["holy spirit"] },
+      "publishedAt": "2026-08-22T06:00:00Z",
+      "durationSeconds": 90,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_4.mp3",
+        "durationSeconds": 726,
+        "sizeBytes": 2179622,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": {
+        "url": "asset:assets/media/video/sib_video_1.mp4",
+        "durationSeconds": 90,
+        "sizeBytes": 4856909,
+        "height": 540,
+        "mimeType": "video/mp4"
+      },
+      "stats": { "playCount": 6280, "downloadCount": 1130, "ratingAvg": 4.7, "ratingCount": 75 },
+      "flags": { "featured": true, "new": false }
+    },
+    {
+      "id": "sib_017",
+      "seriesId": "ser_feasts",
+      "categoryIds": ["cat_feasts", "cat_mary"],
+      "title": { "am": "ምስጢረ ልደት", "en": "The Mystery of the Incarnation" },
+      "description": {
+        "am": "ቃል ሥጋ ሆነ። የገና በዓል የእግዚአብሔርን ፍቅር ጥልቀት ያሳያል።",
+        "en": "The Word became flesh. The feast of the Nativity shows us the depth of God's love for humanity."
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_017_am.jpg",
+        "en": "assets/images/covers/cover_sib_017_en.jpg"
+      },
+      "tags": { "am": ["ልደት", "ማርያም"], "en": ["nativity", "mary"] },
+      "publishedAt": "2026-08-16T06:00:00Z",
+      "durationSeconds": 75,
+      "audio": null,
+      "video": {
+        "url": "asset:assets/media/video/sib_video_2.mp4",
+        "durationSeconds": 75,
+        "sizeBytes": 3815154,
+        "height": 540,
+        "mimeType": "video/mp4"
+      },
+      "stats": { "playCount": 8760, "downloadCount": 1576, "ratingAvg": 4.8, "ratingCount": 112 },
+      "flags": { "featured": false, "new": false }
+    },
+    {
+      "id": "sib_018",
+      "seriesId": "ser_feasts",
+      "categoryIds": ["cat_fasting", "cat_repentance"],
+      "title": { "am": "ዐቢይ ጾምና ሕይወት መታደስ", "en": "Holy Lent and Renewal" },
+      "description": {
+        "am": "ዐቢይ ጾም የንስሐ ጊዜ ነው። ሕይወታችንን በፍቅር፣ በጸሎትና በምሕረት እንዴት እናድስ?",
+        "en": "Great Lent is a season of repentance. How do we renew our life through love, prayer and mercy?"
+      },
+      "speaker": { "am": "አባ ገብረኪዳን", "en": "Aba Gebrekidan" },
+      "thumbnail": {
+        "am": "assets/images/covers/cover_sib_018_am.jpg",
+        "en": "assets/images/covers/cover_sib_018_en.jpg"
+      },
+      "tags": { "am": ["ጾም", "ንስሐ"], "en": ["fasting", "repentance"] },
+      "publishedAt": "2026-08-10T06:00:00Z",
+      "durationSeconds": 397,
+      "audio": {
+        "url": "asset:assets/media/audio/sib_audio_5.mp3",
+        "durationSeconds": 397,
+        "sizeBytes": 1192585,
+        "bitrateKbps": 24,
+        "mimeType": "audio/mpeg"
+      },
+      "video": null,
+      "stats": { "playCount": 5220, "downloadCount": 939, "ratingAvg": 4.9, "ratingCount": 149 },
+      "flags": { "featured": false, "new": false }
+    }
+  ]
+}
